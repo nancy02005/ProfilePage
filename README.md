@@ -22,6 +22,23 @@ This project contains multiple pages including a landing page and a profile page
   - `styles.css` - Profile page styles
 - **Details**: See [ProfilePage/README.md](ProfilePage/README.md) for more information
 
+### QuizApp
+- **Purpose**: Interactive quiz application for testing knowledge
+- **Location**: `QuizApp/` folder
+- **Contents**:
+  - `index.html` - Quiz app HTML
+  - `styles.css` - Quiz app styles
+  - `script.js` - Quiz logic
+- **Details**: See [QuizApp/README.md](QuizApp/README.md) for more information
+
+### Week4
+- **Purpose**: Week 4 project materials and exercises
+- **Location**: `Week4/` folder
+- **Contents**:
+  - `README.md` - Week 4 overview and tasks
+  - `assignments/` - Coding exercises and resources
+- **Details**: See [Week4/README.md](Week4/README.md) for more information
+
 ## Getting Started
 
 1. Navigate to either `LandingPage` or `ProfilePage` folder
@@ -45,3 +62,7 @@ This project contains multiple pages including a landing page and a profile page
 
 ## Support
 For specific details about each page, please refer to their individual README files.
+
+"scripts": {
+  "test": "node --experimental-vm-modules ./node_modules/jest/bin/jest.js --coverage"
+}
