@@ -39,26 +39,13 @@ This project contains multiple pages including a landing page and a profile page
   - `assignments/` - Coding exercises and resources
 - **Details**: See [Week4/README.md](Week4/README.md) for more information
 
-## Getting Started
-
-1. Navigate to either `LandingPage` or `ProfilePage` folder
-2. Open the respective `index.html` file in a web browser
-3. Refer to individual README files for folder-specific details
-
-## Development
-
-- **HTML**: Update HTML files to modify page content and structure
-- **CSS**: Edit CSS files to customize styling
-- **Assets**: Add images and media files to the `assets/` folder where applicable
-
-## Browser Compatibility
-- Test across modern browsers (Chrome, Firefox, Safari, Edge)
-- Ensure responsive design works on mobile devices
-
-## Contributing
-- Keep each page's CSS separate and organized
-- Document any new features or changes in respective README files
-- Maintain consistent naming conventions for assets
+### Week 5
+- **Purpose**: Week 5 project materials and exercises
+- **Location**: `Week5/` folder
+- **Contents**:
+  - `README.md` - Week 5 overview and tasks
+  - `assignments/` - Coding exercises and resources
+- **Details**: See [Week5/README.md](Week5/README.md) for more information
 
 ## Support
 For specific details about each page, please refer to their individual README files.
