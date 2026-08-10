@@ -47,6 +47,14 @@ This project contains multiple pages including a landing page and a profile page
   - `assignments/` - Coding exercises and resources
 - **Details**: See [Week5/README.md](Week5/README.md) for more information
 
+### Week 6
+- **Purpose**: Movie search app built with Vite and TMDB
+- **Location**: `Week6/` folder
+- **Contents**:
+  - `README.md` - Week 6 app overview and setup
+  - `src/` - Source code for the app
+- **Details**: See [Week6/README.md](Week6/README.md) for more information
+
 ## Support
 For specific details about each page, please refer to their individual README files.
 

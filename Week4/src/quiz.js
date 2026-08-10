@@ -113,7 +113,7 @@ function showQuestion() {
     optionsContainer.appendChild(button);
   }
 
-  prevBtn.disabled = currentQuestion === 0;
+  prevBtn.disabled = false;
   nextBtn.textContent = currentQuestion === quizQuestions.length - 1 ? 'Submit' : 'Next';
   updateProgress();
 }
