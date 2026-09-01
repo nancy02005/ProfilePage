@@ -1,18 +1,21 @@
-# Todo Ledger
+# Week 7 - Todo Ledger
 
-A React + Vite todo application for managing daily tasks with filtering, tagging, and local persistence. The app is built around a reducer-driven state model and keeps data in browser storage so tasks remain available after refreshes.
+A React + Vite task manager for creating, organizing, and tracking daily work. The app uses a reducer-driven state model, supports browser persistence, and keeps the core business logic separated from the UI for easier testing and maintenance.
 
 ## Features
 
-- Add new tasks with custom tags
-- Mark tasks as complete or active
-- Filter by status: all, active, or completed
+- Add tasks with optional tags
+- Assign due dates and priority levels
+- Mark tasks complete or active
+- Filter by all, active, or completed status
 - Search tasks by text
 - Filter tasks by tag
-- Clear completed tasks
-- View summary counts for total, active, and completed items
-- Persist application state in localStorage
-- Maintain a clean, testable architecture with domain, state, and UI layers
+- Sort tasks by default, priority, or due date
+- Clear finished tasks in one action
+- View live stats for total, active, and completed tasks
+- Persist app state in localStorage across refreshes
+- Responsive layout for narrow screens
+- Keyboard-friendly form controls and focus states
 
 ## Tech Stack
 
@@ -37,7 +40,6 @@ week7/
 │   ├── App.test.jsx
 │   ├── index.css
 │   ├── main.jsx
-│   ├── assets/
 │   ├── components/
 │   │   ├── FilterBar.jsx
 │   │   ├── Stats.jsx
@@ -47,55 +49,50 @@ week7/
 │   │   └── TodoList.jsx
 │   ├── domain/
 │   │   ├── filters.js
-│   │   ├── filters.test.js
 │   │   ├── persistence.js
-│   │   ├── persistence.test.js
 │   │   ├── todo.js
-│   │   └── todo.test.js
+│   │   └── *.test.js
 │   ├── state/
 │   │   ├── todoReducer.js
-│   │   ├── todoReducer.test.js
-│   │   └── useTodos.js
+│   │   ├── useTodos.js
+│   │   └── *.test.js
 │   └── test/
 │       └── setup.js
+├── dist/
 ├── coverage/
-│   └── coverage-summary.json
-└── README.md
+├── README.md
+└── package-lock.json
 ```
 
 ## Application Architecture
 
-The project follows a simple layered approach:
+The project follows a layered pattern:
 
-- src/components: reusable UI building blocks
-- src/state: reducer and custom hooks for application state
-- src/domain: pure logic for todo operations, filtering, and persistence
-- src/test: shared testing setup
+- src/components: reusable UI elements such as task inputs, lists, filters, and stats
+- src/state: reducer and hook wiring for app state management
+- src/domain: pure logic for task creation, filtering, sorting, and persistence
+- src/test: shared test setup and app-level test coverage
 
-This structure keeps business logic separate from the UI and makes the app easier to test and extend.
+This keeps UI behavior simple while preserving business logic that is easy to test and extend.
 
 ## Getting Started
 
 ### Prerequisites
 
-Make sure you have the following installed:
-
-- Node.js 18 or later
+- Node.js 18+
 - npm
 
-### Installation
+### Install dependencies
 
 ```bash
 npm install
 ```
 
-### Run the development server
+### Start the app locally
 
 ```bash
 npm run dev
 ```
-
-This starts the Vite development server and serves the app locally in the browser.
 
 ### Production build
 
@@ -109,7 +106,7 @@ npm run build
 npm test
 ```
 
-### Run tests with coverage
+### Run coverage
 
 ```bash
 npm run test:coverage
@@ -123,10 +120,11 @@ npm run lint
 
 ## Notes
 
-- The app stores todo state in localStorage using a debounced save pattern.
-- Filter logic is implemented as small composable predicates in the domain layer.
-- Reducer-based state updates keep the application predictable and easier to reason about.
+- State is persisted with localStorage using a debounced save pattern.
+- Filtering is implemented as composable predicate functions in the domain layer.
+- Sorting is available by priority or due date for better planning workflows.
+- The app includes responsive styling and focus states for keyboard accessibility.
 
 ## License
 
-This project is provided for learning and demonstration purposes.
+This project is intended for learning and demonstration purposes.
