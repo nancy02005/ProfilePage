@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  --ink: #f3fbfc;
+  --paper: #ffffff;
+  --paper-raised: #e8f6f6;
+  --hairline: #c8dfe4;
+  --text: #153a4f;
+  --text-muted: #426579;
+  --blue: #224f97;
+  --mint: #0f7c68;
+  --danger: #b83b4d;
+
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --font-sans: 'Inter', system-ui, sans-serif;
+
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--ink);
+  background-image: radial-gradient(circle at 20% -10%, rgba(100, 216, 192, 0.2), transparent 40%);
+  color: var(--text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::placeholder {
+  color: #5a7281;
+  opacity: 1;
+}
+
+:focus-visible {
+  outline: 3px solid #0d5f94;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 4px rgba(13, 95, 148, 0.18);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
