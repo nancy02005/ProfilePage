@@ -55,6 +55,14 @@ This project contains multiple pages including a landing page and a profile page
   - `src/` - Source code for the app
 - **Details**: See [Week6/README.md](Week6/README.md) for more information
 
+### Week 7
+- **Purpose**: To-do app build with React
+- **Location**: `week7/` folder
+- **Contents**:
+  - `README.md` - Week 7 app overview and setup
+  - `src/` - Source code for the app
+- **Details**: See [week7/README.md](week7/README.md) for more information
+
 ## Support
 For specific details about each page, please refer to their individual README files.
 
