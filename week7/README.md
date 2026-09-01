@@ -1,4 +1,4 @@
-# Week 7 - Todo Ledger
+# Week 7 - Todo app
 
 A React + Vite task manager for creating, organizing, and tracking daily work. The app uses a reducer-driven state model, supports browser persistence, and keeps the core business logic separated from the UI for easier testing and maintenance.
 
