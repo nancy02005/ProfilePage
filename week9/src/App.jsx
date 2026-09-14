@@ -27,6 +27,39 @@ const componentRows = [
   { component: 'Alert', status: 'Review', usage: '68%', health: '68%', badgeType: 'warning' }
 ]
 
+const githubReactLibrary = [
+  {
+    name: 'TodoInput',
+    source: 'week7/src/components/TodoInput.jsx',
+    role: 'Creates a new task input form'
+  },
+  {
+    name: 'TodoItem',
+    source: 'week7/src/components/TodoItem.jsx',
+    role: 'Renders an editable task item'
+  },
+  {
+    name: 'TodoList',
+    source: 'week7/src/components/TodoList.jsx',
+    role: 'Displays the list of tasks'
+  },
+  {
+    name: 'FilterBar',
+    source: 'week7/src/components/FilterBar.jsx',
+    role: 'Offers filter and sort controls'
+  },
+  {
+    name: 'TagFilter',
+    source: 'week7/src/components/TagFilter.jsx',
+    role: 'Filters by tag or category'
+  },
+  {
+    name: 'Stats',
+    source: 'week7/src/components/Stats.jsx',
+    role: 'Shows summary counts and progress'
+  }
+]
+
 function App() {
   const [activePage, setActivePage] = useState('overview')
   const [searchTerm, setSearchTerm] = useState('')
@@ -62,6 +95,29 @@ function App() {
           <MetricCard label="Teams" value="08" trend="active" />
           <MetricCard label="Accessibility" value="98" trend="AA" />
         </section>
+
+        {activePage === 'components' && (
+          <section className="library-section">
+            <div className="card-header library-head">
+              <span className="card-title">React Component Library</span>
+              <span className="card-meta">GitHub / Week 7</span>
+            </div>
+            <div className="library-grid">
+              {githubReactLibrary.map((item) => (
+                <article className="library-item" key={item.name}>
+                  <span className="library-icon">✦</span>
+                  <div className="library-copy">
+                    <div className="library-name">{item.name}</div>
+                    <div className="library-role">{item.role}</div>
+                    <a className="library-source" href="#" onClick={(event) => event.preventDefault()}>
+                      {item.source}
+                    </a>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </section>
+        )}
 
         <section className="content-grid">
           <Card className="component-card">
