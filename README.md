@@ -55,6 +55,25 @@ This project contains multiple pages including a landing page and a profile page
   - `src/` - Source code for the app
 - **Details**: See [Week6/README.md](Week6/README.md) for more information
 
+### Week 7 and 8
+- **Purpose**: Todo application with task creation, filtering, sorting, due dates, priority tags, and local persistence
+- **Location**: `week7/` folder
+- **Contents**:
+  - `README.md` - Week 7 project overview and setup
+  - `src/` - App source code, layout, and tests
+  - `package.json` - Vite React app scripts and dependencies
+- **Details**: See [week7/README.md](week7/README.md) for more information
+
+### Week 9
+- **Purpose**: Vite + React component library demo and dashboard-style single-page experience.
+- **Location**: `week9/` folder
+- **Contents**:
+  - `src/App.jsx` - Main React component composition and UI state
+  - `src/styles.css` - Dashboard styling and component library visual system
+  - `package.json` - Vite scripts and dependency setup
+- **Details**: See [week9/README.md](week9/README.md) for more information
+- **Interactive features**: Includes a working search box that filters the component adoption table and an Explore library button that opens the Components view.
+
 ## Support
 For specific details about each page, please refer to their individual README files.
 
