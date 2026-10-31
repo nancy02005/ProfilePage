@@ -1,82 +1,109 @@
-# Project Documentation
+# Deliverables Project Documentation
 
 ## Overview
-This project contains multiple pages including a landing page and a profile page, each with their own structure and styling.
+This workspace contains a collection of front-end projects and learning exercises built across multiple weeks. The projects range from static landing pages and UI mockups to React applications featuring state management, hooks, filtering, routing, and theme toggling.
 
 ## Project Structure
 
 ### LandingPage
-- **Purpose**: Main entry point for the application
-- **Location**: `LandingPage/` folder
-- **Contents**: 
-  - `index.html` - Landing page HTML
-  - `css/styles.css` - Landing page styles
-  - `assets/` - Media files
-- **Details**: See [LandingPage/README.md](LandingPage/README.md) for more information
+- **Purpose**: Marketing-style landing page layout
+- **Location**: `LandingPage/`
+- **Contents**:
+  - `index.html` - page structure
+  - `css/styles.css` - styling and layout
+  - `assets/` - image assets
+- **Details**: See [LandingPage/README.md](LandingPage/README.md)
 
 ### ProfilePage
-- **Purpose**: User profile display page
-- **Location**: `ProfilePage/` folder
+- **Purpose**: User profile page mockup
+- **Location**: `ProfilePage/`
 - **Contents**:
-  - `index.html` - Profile page HTML
-  - `styles.css` - Profile page styles
-- **Details**: See [ProfilePage/README.md](ProfilePage/README.md) for more information
+  - `index.html` - profile markup
+  - `styles.css` - visual styling
+- **Details**: See [ProfilePage/README.md](ProfilePage/README.md)
 
 ### QuizApp
-- **Purpose**: Interactive quiz application for testing knowledge
-- **Location**: `QuizApp/` folder
+- **Purpose**: Interactive quiz application
+- **Location**: `QuizApp/`
 - **Contents**:
-  - `index.html` - Quiz app HTML
-  - `styles.css` - Quiz app styles
-  - `script.js` - Quiz logic
-- **Details**: See [QuizApp/README.md](QuizApp/README.md) for more information
+  - `index.html` - app shell
+  - `styles.css` - quiz styling
+  - `script.js` - quiz logic
+- **Details**: See [QuizApp/README.md](QuizApp/README.md)
 
 ### Week4
-- **Purpose**: Week 4 project materials and exercises
-- **Location**: `Week4/` folder
+- **Purpose**: JavaScript practice and project exercises
+- **Location**: `Week4/`
 - **Contents**:
-  - `README.md` - Week 4 overview and tasks
-  - `assignments/` - Coding exercises and resources
-- **Details**: See [Week4/README.md](Week4/README.md) for more information
+  - `README.md`
+  - `src/` - implementation files
+  - `__tests__/` - test cases
+- **Details**: See [Week4/README.md](Week4/README.md)
 
-### Week 5
-- **Purpose**: Week 5 project materials and exercises
-- **Location**: `Week5/` folder
+### Week5
+- **Purpose**: TypeScript/weather app exercise with API integration
+- **Location**: `Week5/`
 - **Contents**:
-  - `README.md` - Week 5 overview and tasks
-  - `assignments/` - Coding exercises and resources
-- **Details**: See [Week5/README.md](Week5/README.md) for more information
+  - `README.md`
+  - `src/` - app files
+  - `tsconfig.json` and Vite config
+- **Details**: See [Week5/README.md](Week5/README.md)
 
-### Week 6
-- **Purpose**: Movie search app built with Vite and TMDB
-- **Location**: `Week6/` folder
+### Week6
+- **Purpose**: Movie search app with Vite and UI interactions
+- **Location**: `Week6/`
 - **Contents**:
-  - `README.md` - Week 6 app overview and setup
-  - `src/` - Source code for the app
-- **Details**: See [Week6/README.md](Week6/README.md) for more information
+  - `README.md`
+  - `src/` - main app logic
+  - `index.html` and styles
+- **Details**: See [Week6/README.md](Week6/README.md)
 
-### Week 7 and 8
-- **Purpose**: Todo application with task creation, filtering, sorting, due dates, priority tags, and local persistence
-- **Location**: `week7/` folder
+### week7
+- **Purpose**: Todo app with filtering, sorting, local persistence, and task state logic
+- **Location**: `week7/`
 - **Contents**:
-  - `README.md` - Week 7 project overview and setup
-  - `src/` - App source code, layout, and tests
-  - `package.json` - Vite React app scripts and dependencies
-- **Details**: See [week7/README.md](week7/README.md) for more information
+  - `README.md`
+  - `src/` - React components and logic
+  - `public/` and tests
+- **Details**: See [week7/README.md](week7/README.md)
 
-### Week 9
-- **Purpose**: Vite + React component library demo and dashboard-style single-page experience.
-- **Location**: `week9/` folder
+### week9
+- **Purpose**: Component library dashboard demo built in React
+- **Location**: `week9/`
 - **Contents**:
-  - `src/App.jsx` - Main React component composition and UI state
-  - `src/styles.css` - Dashboard styling and component library visual system
-  - `package.json` - Vite scripts and dependency setup
-- **Details**: See [week9/README.md](week9/README.md) for more information
-- **Interactive features**: Includes a working search box that filters the component adoption table and an Explore library button that opens the Components view.
+  - `src/` - app components and styling
+  - `README.md`
+  - `package.json`
+- **Details**: See [week9/README.md](week9/README.md)
 
-## Support
-For specific details about each page, please refer to their individual README files.
+### week10
+- **Purpose**: Task manager app using React state, derived data, and local storage patterns
+- **Location**: `week10/`
+- **Contents**:
+  - `src/` - app logic, components, hooks, and utilities
+  - `README.md`
+  - `package.json`
+- **Details**: See [week10/README.md](week10/README.md)
 
-"scripts": {
-  "test": "node --experimental-vm-modules ./node_modules/jest/bin/jest.js --coverage"
-}
+### week11
+- **Purpose**: Blog UI with routing, theme toggle, and accessible React patterns
+- **Location**: `week11/`
+- **Contents**:
+  - `src/` - app, routes, theme context, and styling
+  - `README.md`
+  - `package.json`
+  - `vite.config.js`
+- **Details**: See [week11/README.md](week11/README.md)
+
+## How to Use
+
+Open any project folder in the workspace and follow that folder's README for setup and usage instructions. Most of the React/Vite projects can be run with:
+
+```bash
+npm install
+npm run dev
+```
+
+## Summary
+
+This collection demonstrates progressive front-end development skills, from static HTML/CSS projects to React apps using component composition, hooks, context, filtering, persistence, and routing.
